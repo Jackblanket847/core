@@ -52,7 +52,7 @@
     "@metamask/transaction-controller": "^60.4.0",
     "@metamask/utils": "^11.8.1",
     "lodash": "^4.17.21",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@metamask/auto-changelog": "^3.4.4",

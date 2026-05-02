@@ -2474,7 +2474,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
     webextension-polyfill: "npm:^0.12.0"
   peerDependencies:
     "@metamask/keyring-controller": ^23.0.0
@@ -2636,7 +2636,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
     webextension-polyfill: "npm:^0.12.0"
   peerDependencies:
     "@metamask/account-tree-controller": ^1.0.0
@@ -2761,7 +2761,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/accounts-controller": ^33.0.0
     "@metamask/assets-controllers": ^77.0.0
@@ -2799,7 +2799,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/accounts-controller": ^33.0.0
     "@metamask/bridge-controller": ^47.0.0
@@ -3092,7 +3092,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   languageName: unknown
   linkType: soft
 
@@ -3327,7 +3327,7 @@ __metadata:
     ts-jest: "npm:^27.1.4"
     typedoc: "npm:^0.24.8"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   languageName: unknown
   linkType: soft
 
@@ -3588,7 +3588,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@babel/runtime": ^7.0.0
     "@metamask/network-controller": ^24.0.0
@@ -3725,7 +3725,7 @@ __metadata:
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
     ulid: "npm:^2.3.0"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   languageName: unknown
   linkType: soft
 
@@ -3795,7 +3795,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   languageName: unknown
   linkType: soft
 
@@ -3817,7 +3817,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   languageName: unknown
   linkType: soft
 
@@ -3877,7 +3877,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
     webextension-polyfill: "npm:^0.12.0"
   peerDependencies:
     "@metamask/account-api": ^0.12.0
@@ -3976,7 +3976,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/accounts-controller": ^33.0.0
     "@metamask/snaps-controllers": ^14.0.0
@@ -4041,7 +4041,7 @@ __metadata:
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
     uri-js: "npm:^4.4.1"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/error-reporting-service": ^2.0.0
   languageName: unknown
@@ -4116,7 +4116,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/keyring-controller": ^23.0.0
     "@metamask/profile-sync-controller": ^25.0.0
@@ -4252,7 +4252,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/network-controller": ^24.0.0
   languageName: unknown
@@ -4388,7 +4388,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   languageName: unknown
   linkType: soft
 
@@ -4523,7 +4523,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/signature-controller": ^34.0.0
     "@metamask/transaction-controller": ^60.0.0
@@ -4554,7 +4554,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/accounts-controller": ^33.0.0
     "@metamask/approval-controller": ^7.0.0
@@ -4809,7 +4809,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@babel/runtime": ^7.0.0
     "@metamask/accounts-controller": ^33.0.0
@@ -4849,7 +4849,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/approval-controller": ^7.0.0
     "@metamask/eth-block-tracker": ">=9"
@@ -14546,6 +14546,15 @@ __metadata:
   version: 1.0.1
   resolution: "utils-merge@npm:1.0.1"
   checksum: 10/5d6949693d58cb2e636a84f3ee1c6e7b2f9c16cb1d42d0ecb386d8c025c69e327205aa1c69e2868cc06a01e5e20681fbba55a4e0ed0cce913d60334024eae798
+  languageName: node
+  linkType: hard
+
+"uuid@npm:^14.0.0":
+  version: 14.0.0
+  resolution: "uuid@npm:14.0.0"
+  bin:
+    uuid: dist-node/bin/uuid
+  checksum: 10/8ee9b98f9650e25555515f7a28d3c3ae9364e72f7bb19b9e08b681bc135338beba5509b2830f6ae1cfaba4d45401da0d16d4d109b977097bc3d6ba0c5583341b
   languageName: node
   linkType: hard
 
